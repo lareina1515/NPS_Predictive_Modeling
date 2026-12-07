@@ -23,8 +23,10 @@ For detailed descriptions of all variables in our final dataset, please refer to
 - **pandas**: `3.0.3`
 - **scikit-learn**: `1.9.0`
 - **requests**: `2.34.2`
-- **jupyter**
+- **shap**: `0.52.0`
+- **xgboost**: `3.2.0`
 - **python-dotenv**
+- **jupyter**
 
 ---
 
